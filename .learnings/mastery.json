@@ -1,0 +1,50 @@
+{
+  "stage1_pre_processing": {
+    "list_comprehension": {"score": 0, "attempts": 0, "last_error": null},
+    "list_zip_enumerate": {"score": 0, "attempts": 0, "last_error": null},
+    "dict_label_mapping": {"score": 0, "attempts": 0, "last_error": null},
+    "glob_pathlib": {"score": 0, "attempts": 0, "last_error": null},
+    "np_read_normalize": {"score": 0, "attempts": 0, "last_error": null},
+    "dtype_channel_convert": {"score": 0, "attempts": 0, "last_error": null},
+    "np_stack_concat": {"score": 0, "attempts": 0, "last_error": null},
+    "indexing_slicing": {"score": 0, "attempts": 0, "last_error": null},
+    "np_shape_manipulation": {"score": 0, "attempts": 0, "last_error": null},
+    "train_val_split": {"score": 0, "attempts": 0, "last_error": null}
+  },
+  "stage2_model_transform": {
+    "np_to_tensor": {"score": 0, "attempts": 0, "last_error": null},
+    "permute_dims": {"score": 0, "attempts": 0, "last_error": null},
+    "unsqueeze_squeeze": {"score": 0, "attempts": 0, "last_error": null},
+    "tensor_resize": {"score": 0, "attempts": 0, "last_error": null},
+    "normalize_transform": {"score": 0, "attempts": 0, "last_error": null},
+    "tensor_padding": {"score": 0, "attempts": 0, "last_error": null},
+    "tensor_dtype_device": {"score": 0, "attempts": 0, "last_error": null},
+    "data_augment_tensor": {"score": 0, "attempts": 0, "last_error": null},
+    "tensor_clone_contiguous": {"score": 0, "attempts": 0, "last_error": null},
+    "collate_batch": {"score": 0, "attempts": 0, "last_error": null}
+  },
+  "stage3_inference": {
+    "bool_indexing_mask": {"score": 0, "attempts": 0, "last_error": null},
+    "dim_reduction": {"score": 0, "attempts": 0, "last_error": null},
+    "batch_ops": {"score": 0, "attempts": 0, "last_error": null},
+    "tensor_reduction": {"score": 0, "attempts": 0, "last_error": null},
+    "view_reshape": {"score": 0, "attempts": 0, "last_error": null},
+    "cat_split_chunk": {"score": 0, "attempts": 0, "last_error": null},
+    "broadcasting": {"score": 0, "attempts": 0, "last_error": null},
+    "torch_no_grad": {"score": 0, "attempts": 0, "last_error": null},
+    "einsum_matmul": {"score": 0, "attempts": 0, "last_error": null},
+    "gather_scatter": {"score": 0, "attempts": 0, "last_error": null}
+  },
+  "stage4_post_processing": {
+    "detach_to_numpy": {"score": 0, "attempts": 0, "last_error": null},
+    "tensor_postprocess": {"score": 0, "attempts": 0, "last_error": null},
+    "coord_transform": {"score": 0, "attempts": 0, "last_error": null},
+    "nms_postprocess": {"score": 0, "attempts": 0, "last_error": null},
+    "colorspace_convert": {"score": 0, "attempts": 0, "last_error": null},
+    "visualization": {"score": 0, "attempts": 0, "last_error": null},
+    "cv_drawing": {"score": 0, "attempts": 0, "last_error": null},
+    "batch_visualization": {"score": 0, "attempts": 0, "last_error": null},
+    "result_serialization": {"score": 0, "attempts": 0, "last_error": null},
+    "image_save_export": {"score": 0, "attempts": 0, "last_error": null}
+  }
+}
